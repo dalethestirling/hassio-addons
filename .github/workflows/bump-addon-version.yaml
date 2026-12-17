@@ -95,7 +95,3 @@ jobs:
         run: |
           ADDONS="${{ steps.find_addon.outputs.addons }}"
           gh pr edit --body "$(gh pr view --json body -q .body)
-
----
-
-**Automated add-on version bump:** This PR also updates the add-on version and CHANGELOG for: $ADDONS."
